@@ -27,3 +27,11 @@ None.
 ## Adding a Contract Listing
 
 Edit `contracts.json` following the existing schema. Push to main — validation runs automatically, then the site redeploys.
+
+## Learned rules
+
+<!-- tribunal:learned-rules:start -->
+- Keep `actions/checkout`, `actions/setup-node`, `actions/configure-pages`, and `actions/upload-pages-artifact` pinned to full release commit SHAs with version comments (for example, `# v7.0.0`); keep checkout and setup-node pins consistent across all three workflows in `.github/workflows/`.
+
+- Tribunal's data for this repository (review guidance, memory notes and feedback records) is kept at https://github.com/burnt-labs/deployed-contract-listings/tree/tribunal/data; what is kept and who can read it: https://github.com/burnt-labs/tribunal/blob/main/docs/data-policy.md. It is private: ask a Tribunal maintainer for read access.
+<!-- tribunal:learned-rules:end -->
