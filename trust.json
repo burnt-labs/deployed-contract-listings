@@ -1,7 +1,9 @@
 {
   "files": {
+    "memory/INDEX.md": "f254754433b3839d20d308f8fc7c03220c2473d8ce032f6ce051d275e4e80bc8",
+    "memory/notes/registry-tracks-stored-code.md": "a3ae4e1b213657938d9e9694f4c05bb488b4c54c9068649806f341f450dc8e59",
     "stats.json": "26d9fc0857d6ea29cacc984f18011f5be598c493c0fb09032106d6e35f1d6b68"
   },
-  "sealed": "bc08f1d564ffd8f15d3d85f5f81d7cb2a0d8aa86",
+  "sealed": "45ab6e3a034c5f7637306fa9e9dbfa272ad1126c",
   "version": 1
 }
