@@ -1,6 +1,6 @@
 require('dotenv').config();
 const { DirectSecp256k1HdWallet } = require("@cosmjs/proto-signing");
-const { SigningCosmWasmClient } = require("@cosmjs/cosmwasm-stargate");
+const { SigningCosmWasmClient } = require("@cosmjs/cosmwasm");
 const { GasPrice } = require("@cosmjs/stargate");
 const fs = require('fs');
 const axios = require('axios');

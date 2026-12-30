@@ -4,6 +4,7 @@
   "description": "Registry of deployed contracts on Xion blockchain",
   "main": "index.js",
   "scripts": {
+    "test": "node --test tests/*.test.js",
     "validate": "node scripts/validate.js",
     "verify": "node scripts/verify-contracts.js",
     "validate:new": "node scripts/unified-validator.js --validate-only -v",
@@ -23,9 +24,9 @@
   "author": "Burnt Labs",
   "license": "MIT",
   "dependencies": {
-    "@cosmjs/cosmwasm-stargate": "^0.36.1",
-    "@cosmjs/proto-signing": "^0.36.1",
-    "@cosmjs/stargate": "^0.36.1",
+    "@cosmjs/cosmwasm": "^0.39.0",
+    "@cosmjs/proto-signing": "^0.39.0",
+    "@cosmjs/stargate": "^0.39.0",
     "axios": "^1.15.0",
     "dotenv": "^17.2.3"
   },
@@ -36,12 +37,16 @@
   },
   "overrides": {
     "qs": "6.15.3",
-    "ws": "7.5.13"
+    "ws": "7.5.13",
+    "@cosmjs/encoding": {
+      "@scure/base": "~2.2.0"
+    }
   },
   "pnpm": {
     "overrides": {
       "qs": "6.15.3",
-      "ws": "7.5.13"
+      "ws": "7.5.13",
+      "@cosmjs/encoding>@scure/base": "~2.2.0"
     }
   },
   "packageManager": "pnpm@9.15.4"
