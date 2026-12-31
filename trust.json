@@ -1,9 +1,10 @@
 {
   "files": {
-    "memory/INDEX.md": "f254754433b3839d20d308f8fc7c03220c2473d8ce032f6ce051d275e4e80bc8",
+    "memory/INDEX.md": "9f413e1cc4e69c61e9ccceaf52c45d707a463e48ea6dea8925919b1c58e3f9f6",
+    "memory/notes/cosmjs-encoding-compatibility-overrides.md": "892e671977f72a0d9b452f888943f814de1e9bfca45d8b19511b1f2578e67338",
     "memory/notes/registry-tracks-stored-code.md": "a3ae4e1b213657938d9e9694f4c05bb488b4c54c9068649806f341f450dc8e59",
     "stats.json": "dcccd4032ab30e8877018a27cafc81bce8c618d69ead7ec97e8ed49011b15a97"
   },
-  "sealed": "516a6193cd49038a0d70b3b061d44c360b94c519",
+  "sealed": "9b009fdac85a4adc7346f7ca202a54fc7f26e1a0",
   "version": 1
 }
